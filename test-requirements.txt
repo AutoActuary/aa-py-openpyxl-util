@@ -1,5 +1,5 @@
 aa_py_xl==13.*; sys_platform == 'win32'  # Optional
-portalocker==2.7.0
+portalocker==2.10.1
 locate==1.1.1
 pandas==2.*
 importtime_convert==1.*
